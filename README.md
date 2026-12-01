@@ -40,3 +40,43 @@ EDUCARD-System-Using-Machine-Learning/
 ├── frontend/           # Student profile UI and prediction views
 ├── docs/               # Synopsis, reports, and documentation
 └── README.md
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# EduCard System Using Machine Learning
+
+![B.Tech CSE Major Project](https://img.shields.io/badge/Project-B.Tech%20CSE%20Major-blue)
+![Session](https://img.shields.io/badge/Session-2026--27-informational)
+![Status](https://img.shields.io/badge/Status-In%20Development-success)
+
+A digital platform that organizes student information into a structured electronic card/profile and uses machine learning to analyze student records for patterns and predictions accessible to authorized users.
+
+## System Flow
+
+```text
+[Authorized User / Admin]
+           │
+           ▼
+[EduCard Web Interface] ──► [Input Validation & Access Control]
+           │                               │
+           ▼                               ▼
+ [Application Backend] ◄────────► [Database (MySQL / SQLite)]
+           │
+           ▼
+[ML Pipeline (Preprocessing + Trained Model)]
+           │
+           ▼
+[Prediction & Insights View on EduCard]
